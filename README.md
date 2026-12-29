@@ -13,7 +13,7 @@ Select a word, phrase, sentence, code fragment, or error message in a conversati
 - **Collapsed request** — the initial explanation request enters the child Session as a DSH trigger context, so the conversation shows a collapsed Continue Ask request that expands to reveal the selection and location.
 - **Follow-ups** — ask further questions in the same child Session; answers stay in the explanatory role.
 - **Session tree** — child Continue Ask Sessions are listed and reachable from the session header.
-- **Configurable depth** — set the maximum recursion depth (1–10) for independent Continue Ask Sessions in the plugin settings.
+- **Bounded recursion** — Continue Ask Sessions can recurse up to 10 levels deep.
 - **Localized** — English and Chinese UI.
 
 ## Requirements
@@ -22,6 +22,18 @@ Select a word, phrase, sentence, code fragment, or error message in a conversati
 - Node.js `^22.19.0 || >=24.0.0`.
 
 ## Install
+
+### In the DSH GUI
+
+Open **Plugins** → **Add plugin**, enter the package name, and select **Install**:
+
+```text
+dsh-continue-ask
+```
+
+The same field also accepts the GitHub repository address or a local directory path. If you install through a registry mirror, pick it in the install source selector.
+
+### From the command line
 
 From the npm registry, in the DSH profile you use:
 
@@ -35,17 +47,7 @@ Or from a local checkout:
 dsh plugin add /absolute/path/to/dsh-continue-ask --profile <profile>
 ```
 
-In the Desktop or Web GUI you can also open **Plugins** > **Add plugin** and install the npm package or the local directory. The plugin's directory is the package root, so installing the repository itself works.
-
 The bundle patch inserts three rows: the plugin itself, the auxiliary model slot it uses, and the `continue-ask` Agent preset. Enable the bundle in **Plugins** if it arrives disabled.
-
-## Configuration
-
-The settings page exposes one option:
-
-| Key | Default | Meaning |
-| --- | --- | --- |
-| `maxDepth` | 3 | Maximum recursion depth for independent Continue Ask Sessions (integer 1–10). |
 
 ## How it works
 

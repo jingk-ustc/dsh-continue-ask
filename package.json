@@ -1,6 +1,6 @@
 {
   "name": "dsh-continue-ask",
-  "version": "0.4.17",
+  "version": "0.4.18",
   "description": "Create persistent explanation subagents from selected conversation text.",
   "keywords": [
     "dsh",
@@ -39,7 +39,8 @@
     "client.js",
     "cordis.patch.yml",
     "locale/*.json",
-    "docs",
+    "docs/DETAIL.md",
+    "docs/DEVELOPMENT.md",
     "icon.svg",
     "README.md",
     "README.zh.md",

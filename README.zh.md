@@ -4,6 +4,22 @@
 
 在会话中选中词、短语、句子、代码或错误信息后，点击旁边的 **继续问**（Continue Ask），插件会用原生 spawn 创建一个独立子会话，结合选区在原消息中的位置和少量局部上下文给出解释。它不修改原会话，也不向父 Agent 发送 settlement notice。
 
+![继续问演示：选中文字，点击继续问，在子会话中查看解释](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/continue-ask.gif)
+
+## 使用演示
+
+1. 在会话中选中一段文字，会出现一个小操作条，点击 **继续问**（Continue Ask）。
+
+   ![选中文字后点击继续问](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/01-select-continue-ask.png)
+
+2. 会打开一个子会话。请求折叠为一行 Continue Ask，展开后显示源位置和选区；会话头部列出 Continue Ask 子会话。
+
+   ![折叠的继续问请求与子会话树](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/02-collapsed-request-and-session-tree.png)
+
+3. 下方给出解释。继续追问仍保持解释角色。
+
+   ![继续问子会话中的解释](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/03-explanation-in-child-session.png)
+
 ## 功能
 
 - **就地解释** — 选中文字一键打开侧边会话中的解释。

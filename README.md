@@ -4,6 +4,22 @@ A lightweight "select and explain" plugin for [DeepSeek Harness](https://github.
 
 Select a word, phrase, sentence, code fragment, or error message in a conversation, then click **Continue Ask** next to it. The plugin spawns an independent child Session (via native spawn) that explains the selection using its position in the original message and a small amount of local context. It never modifies the original conversation and never sends a settlement notice back to the parent Agent.
 
+![Continue Ask demo: select text, click Continue Ask, and read the explanation in the child session](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/continue-ask.gif)
+
+## Walkthrough
+
+1. Select text in a conversation. A small action bar appears; click **Continue Ask**.
+
+   ![Selecting text and clicking Continue Ask](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/01-select-continue-ask.png)
+
+2. A child Session opens. The request is collapsed to a Continue Ask row that expands to show the source location and the selection; the session header lists Continue Ask child Sessions.
+
+   ![Collapsed Continue Ask request and the child-session tree](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/02-collapsed-request-and-session-tree.png)
+
+3. The explanation appears below. Follow-up questions stay in the same explanatory role.
+
+   ![Explanation in the Continue Ask child session](https://raw.githubusercontent.com/jingk-ustc/dsh-continue-ask/main/docs/media/03-explanation-in-child-session.png)
+
 ## Features
 
 - **Explain in place** — one click on the selected text opens an explanation in a side Session.

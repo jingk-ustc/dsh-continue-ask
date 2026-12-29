@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Continue asking",
+    "description": "Create a persistent explanation child from selected conversation text.",
+    "detail": "docs/DETAIL.md"
+  }
+}
